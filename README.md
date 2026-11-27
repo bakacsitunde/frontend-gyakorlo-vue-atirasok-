@@ -1,1 +1,0 @@
-# frontend-gyakorlo-vue-atirasok-
