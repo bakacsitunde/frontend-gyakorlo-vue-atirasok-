@@ -1,0 +1,81 @@
+{
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Kis Csiga Bisztró",
+      "photo": "https://picsum.photos/seed/res1/400/260",
+      "cuisine": "magyar",
+      "city": "Szeged",
+      "priceLevel": 2,
+      "rating": 4.3,
+      "seats": 40,
+      "delivery": true,
+      "vegetarianFriendly": true,
+      "description": "Házias ételek, napi menüvel."
+    },
+    {
+      "id": 2,
+      "name": "Sakura Sushi",
+      "photo": "https://picsum.photos/seed/res2/400/260",
+      "cuisine": "japán",
+      "city": "Szeged",
+      "priceLevel": 3,
+      "rating": 4.7,
+      "seats": 28,
+      "delivery": true,
+      "vegetarianFriendly": false,
+      "description": "Friss halak és kézzel készített sushi."
+    },
+    {
+      "id": 3,
+      "name": "Tűzhely Pizzéria",
+      "photo": "https://picsum.photos/seed/res3/400/260",
+      "cuisine": "olasz",
+      "city": "Pécs",
+      "priceLevel": 2,
+      "rating": 4.0,
+      "seats": 55,
+      "delivery": true,
+      "vegetarianFriendly": true,
+      "description": "Kőkemencés pizzák vékony tésztával."
+    },
+    {
+      "id": 4,
+      "name": "Aranykanál",
+      "photo": "https://picsum.photos/seed/res4/400/260",
+      "cuisine": "magyar",
+      "city": "Győr",
+      "priceLevel": 3,
+      "rating": 4.5,
+      "seats": 70,
+      "delivery": false,
+      "vegetarianFriendly": false,
+      "description": "Hagyományos magyar konyha, kerthelyiséggel."
+    },
+    {
+      "id": 5,
+      "name": "Zöld Tányér",
+      "photo": "https://picsum.photos/seed/res5/400/260",
+      "cuisine": "vegán",
+      "city": "Eger",
+      "priceLevel": 2,
+      "rating": 4.6,
+      "seats": 32,
+      "delivery": true,
+      "vegetarianFriendly": true,
+      "description": "Növényi alapú ételek, helyi alapanyagokból."
+    },
+    {
+      "id": 6,
+      "name": "Dunakanyar Étterem",
+      "photo": "https://picsum.photos/seed/res6/400/260",
+      "cuisine": "magyar",
+      "city": "Budapest",
+      "priceLevel": 4,
+      "rating": 4.2,
+      "seats": 120,
+      "delivery": false,
+      "vegetarianFriendly": false
+    }
+  ]
+}
