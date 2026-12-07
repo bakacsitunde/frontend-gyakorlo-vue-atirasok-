@@ -1,0 +1,75 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "Csillagrobbanás",
+      "developer": "Nova Műhely",
+      "cover": "https://picsum.photos/seed/game1/300/400",
+      "releaseYear": 2023,
+      "price": 7990,
+      "rating": 8.4,
+      "multiplayer": true,
+      "genre": "lövöldözős",
+      "description": "Űrcsaták négy fős csapatokban."
+    },
+    {
+      "id": 2,
+      "title": "Erdei Kaland",
+      "developer": "Zöld Pixel",
+      "cover": "https://picsum.photos/seed/game2/300/400",
+      "releaseYear": 2020,
+      "price": 0,
+      "rating": 7.2,
+      "multiplayer": false,
+      "genre": "kaland",
+      "description": "Felfedezős játék egy varázslatos erdőben."
+    },
+    {
+      "id": 3,
+      "title": "Toronyvédő",
+      "developer": "Kőfal Stúdió",
+      "cover": "https://picsum.photos/seed/game3/300/400",
+      "releaseYear": 2018,
+      "price": 2490,
+      "rating": 6.8,
+      "multiplayer": false,
+      "genre": "stratégia",
+      "description": "Védd meg a várat a támadó hullámoktól."
+    },
+    {
+      "id": 4,
+      "title": "Gyorsulási Láz",
+      "developer": "Turbó Kft.",
+      "cover": "https://picsum.photos/seed/game4/300/400",
+      "releaseYear": 2022,
+      "price": 5990,
+      "rating": 9.1,
+      "multiplayer": true,
+      "genre": "verseny",
+      "description": "Városi autóversenyek valós időben."
+    },
+    {
+      "id": 5,
+      "title": "Titkos Kamra",
+      "developer": "Zöld Pixel",
+      "cover": "https://picsum.photos/seed/game5/300/400",
+      "releaseYear": 2017,
+      "price": 3490,
+      "rating": 7.9,
+      "multiplayer": false,
+      "genre": "rejtvény"
+    },
+    {
+      "id": 6,
+      "title": "Kártyavár",
+      "developer": "Kőfal Stúdió",
+      "cover": "https://picsum.photos/seed/game6/300/400",
+      "releaseYear": 2024,
+      "price": 1490,
+      "rating": 5.5,
+      "multiplayer": true,
+      "genre": "kártyajáték",
+      "description": "Gyors kártyacsaták a barátaiddal."
+    }
+  ]
+}
